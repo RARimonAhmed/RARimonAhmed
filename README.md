@@ -87,10 +87,30 @@
     <td width="50%">
       <h3 align="center">FlyO Multi-Service Booking</h3>
       <div align="center">
-        <a href="https://play.google.com/store/apps/details?id=com.flyO.co" target="_blank">
+        <a href="https://play.google.com/store/apps/details?id=com.fly0.co" target="_blank">
           <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Play Store"/>
         </a>
         <p><strong>Flutter, Dart, Payment Gateway</strong> - Comprehensive multi-service booking platform</p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3 align="center">Amar School</h3>
+      <div align="center">
+        <a href="https://play.google.com/store/apps/details?id=com.amarschool.app&hl=en&gl=US" target="_blank">
+          <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Play Store"/>
+        </a>
+        <p><strong>Dart, Flutter, HTTP, MVVM,Provider,Dependency Injection</strong> - A School Management Software</p>
+      </div>
+    </td>
+    <td width="50%">
+      <h3 align="center">Delix Courier Merchant App</h3>
+      <div align="center">
+        <a href="https://play.google.com/store/apps/details?id=com.delix.merchant" target="_blank">
+          <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Play Store"/>
+        </a>
+        <p><strong>Flutter, Dart, Payment Gateway, MVVM, Dio</strong>Delix Merchant – Your Smart Delivery & Courier Management Solution</p>
       </div>
     </td>
   </tr>
