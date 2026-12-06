@@ -1,189 +1,154 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=0A66C2&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B+I'm+Rimon+Ahmed;Flutter+Developer;Mobile+App+Developer;2%2B+Years+Experience" alt="Typing SVG" />
-</div>
 
-<h3 align="center">🚀 Results-driven Software Developer | Flutter & Android Specialist</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,100:2F54EB&height=190&section=header&text=Rimon%20Ahmed&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Mobile%20Application%20Developer%20%E2%80%94%20Flutter%20%C2%B7%20Kotlin%20%C2%B7%20Swift&descSize=17&descAlignY=58" alt="Rimon Ahmed, Mobile Application Developer" width="100%"/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ra-rimon-ahmed-a98a8926a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:rayhanahmedrimon44@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=2F54EB&center=true&vCenter=true&width=560&lines=I+build+apps+that+work+inside+every+app;Shipped+Aissista+on+5+platforms+and+3+stores;Flutter+%2B+native+Android%2C+iOS+and+desktop;Open+to+new+roles+%E2%80%94+remote+or+Dhaka" alt="Typing intro"/>
+
+<p>
+  <a href="https://rarimonahmed.github.io/"><img src="https://img.shields.io/badge/Portfolio-rarimonahmed.github.io-2F54EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/ra-rimon-ahmed/"><img src="https://img.shields.io/badge/LinkedIn-ra--rimon--ahmed-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:rayhanahmedrimon44@gmail.com"><img src="https://img.shields.io/badge/Email-rayhanahmedrimon44%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://rarimonahmed.github.io/assets/Rimon_Ahmed_Mobile_Application_Developer_CV.pdf"><img src="https://img.shields.io/badge/Resume-PDF-0B1220?style=flat-square&logo=readdotcv&logoColor=white" alt="Resume PDF"/></a>
+  <img src="https://img.shields.io/badge/Status-Open_to_new_roles-12805C?style=flat-square" alt="Open to new roles"/>
 </p>
 
----
-
-### 👨‍💻 About Me
-
-- 🔭 **Currently working as** Mobile App Developer at **SpaGreen Creative**
-- 💼 **2+ years** of specialized expertise in Flutter and Native Android development
-- 🎯 **Passionate about** building robust cross-platform mobile applications
-- 📱 Delivered **9+ successful projects** to Play Store and App Store
-- 🎓 **Education:** Diploma in Computer Technology (CGPA: 3.71/4.0) | Pursuing BSc in CSE
-- 🌱 **Currently exploring** Clean Architecture, Advanced State Management, and Performance Optimization
-- 💡 **Interests:** Mobile Development, UI/UX Design, Open Source Contribution
-- 📫 **Reach me at:** rayhanahmedrimon44@gmail.com
-
----
-
-### 🛠️ Tech Stack
-
-#### **Languages**
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-#### **Mobile Development**
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
-
-#### **State Management**
-![GetX](https://img.shields.io/badge/GetX-8B5CF6?style=for-the-badge&logo=flutter&logoColor=white)
-![Riverpod](https://img.shields.io/badge/Riverpod-0175C2?style=for-the-badge&logo=flutter&logoColor=white)
-![Provider](https://img.shields.io/badge/Provider-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![BLoC](https://img.shields.io/badge/BLoC-0175C2?style=for-the-badge&logo=flutter&logoColor=white)
-
-#### **Backend & Database**
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=api&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-#### **Tools & Technologies**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RARimonAhmed&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RARimonAhmed&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170"/>
 </div>
 
+## About me
+
+I'm a **Mobile Application Developer** in Dhaka, Bangladesh, with **4 years** of professional experience (since January 2023) building and shipping Flutter and native apps.
+
+- At **Solution Explorer LLC** I was the main developer of **[Aissista](https://aissista.com)**, an AI writing assistant that works inside any app on **Android, iOS, Windows, macOS and Linux**. 630+ commits in one year.
+- I write the native side too: Android Accessibility Service, overlays and keyboard in **Kotlin**, iOS keyboard and share extensions in **Swift**, and desktop integrations in **C++**.
+- Earlier I shipped streaming, Android TV, CCTV (**100K+ downloads**), education and delivery apps.
+- Studying for a **B.Sc. in CSE** at Uttara University. Diploma in Computer Technology, CGPA 3.71 / 4.00.
+
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RARimonAhmed&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+| 4 years | 5 platforms | 3 app stores | 100K+ |
+|:---:|:---:|:---:|:---:|
+| professional mobile development | Android, iOS, Windows, macOS, Linux | Google Play, App Store, Microsoft Store | downloads on CamView TV |
+
 </div>
 
----
-
-### 🚀 Featured Projects
+## Featured: Aissista
 
 <table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">CamView TV</h3>
-      <div align="center">
-        <a href="https://play.google.com/store/apps/details?id=com.spagreen.cctv" target="_blank">
-          <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Play Store"/>
-        </a>
-        <p><strong>Android, Java, RTSP, MVVM</strong> - CCTV monitoring application for real-time surveillance</p>
-      </div>
-    </td>
-    <td width="50%">
-      <h3 align="center">FlyO Multi-Service Booking</h3>
-      <div align="center">
-        <a href="https://play.google.com/store/apps/details?id=com.fly0.co" target="_blank">
-          <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Play Store"/>
-        </a>
-        <p><strong>Flutter, Dart, Payment Gateway</strong> - Comprehensive multi-service booking platform</p>
-      </div>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Amar School</h3>
-      <div align="center">
-        <a href="https://play.google.com/store/apps/details?id=com.amarschool.app&hl=en&gl=US" target="_blank">
-          <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Play Store"/>
-        </a>
-        <p><strong>Dart, Flutter, HTTP, MVVM,Provider,Dependency Injection</strong> - A School Management Software</p>
-      </div>
-    </td>
-    <td width="50%">
-      <h3 align="center">Delix Courier Merchant App</h3>
-      <div align="center">
-        <a href="https://play.google.com/store/apps/details?id=com.delix.merchant" target="_blank">
-          <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Play Store"/>
-        </a>
-        <p><strong>Flutter, Dart, Payment Gateway, MVVM, Dio</strong>Delix Merchant – Your Smart Delivery & Courier Management Solution</p>
-      </div>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">OXOO Flutter</h3>
-      <div align="center">
-        <a href="https://play.google.com/store/apps/details?id=com.oxoo.spagreen" target="_blank">
-          <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Play Store"/>
-        </a>
-        <p><strong>Flutter, Video Streaming</strong> - Live TV & Movie Portal App with payment integration</p>
-      </div>
-    </td>
-    <td width="50%">
-      <h3 align="center">Delix Delivery Ecosystem</h3>
-      <div align="center">
-        <a href="https://play.google.com/store/apps/details?id=com.delix.rider" target="_blank">
-          <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Play Store"/>
-        </a>
-        <p><strong>Flutter, GetX, Google Maps</strong> - Delivery management with real-time tracking</p>
-      </div>
-    </td>
-  </tr>
+<tr>
+<td width="96" valign="top"><img src="https://rarimonahmed.github.io/assets/icons/com.aissista.aissista_ai.png" width="80" alt="Aissista icon"/></td>
+<td>
+
+**AI writing assistant: select text in any app, then rewrite, summarize, translate or fix it with AI.**<br/>
+One Flutter codebase, with separate Flutter engines for the main app, the writing overlay and the desktop prompt panel, and native code on every platform.
+
+<a href="https://play.google.com/store/apps/details?id=com.aissista.aissista_ai"><img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"/></a>
+<a href="https://apps.apple.com/us/app/aissista/id6793604146"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store"/></a>
+<a href="https://apps.microsoft.com/detail/9n84mnlcl8sd"><img src="https://img.shields.io/badge/Microsoft_Store-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Microsoft Store"/></a>
+<a href="https://aissista.com"><img src="https://img.shields.io/badge/aissista.com-2F54EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+
+</td>
+</tr>
 </table>
 
+| Platform | Stack | What I built |
+|---|---|---|
+| **Android** | Kotlin, Jetpack Compose | Accessibility Service that detects selected text in any app, floating bubble and overlay, Replace / Insert back into the field, custom keyboard (IME) with AI toolbar. Rebuilt the app natively, with background parts in separate processes and an AES-GCM encrypted session. |
+| **iOS** | Swift | Keyboard extension with AI toolbar, dark mode and emoji panel; Share extension; sign-in shared through App Groups and Keychain; fixed the App Store review rejection. |
+| **Windows** | C++, MSIX | System-wide text selection, floating button, global prompt hotkeys, tray and launch at startup; MSIX for the Microsoft Store and an Inno Setup installer. |
+| **macOS** | Swift, AX API | Selection capture through the Accessibility API, paste-back with CGEvent; signed and notarized DMG built with GitHub Actions. |
+| **Linux** | GTK, .deb | Selection overlay, global hotkeys, .deb packaging and CI on Ubuntu 22.04 and 24.04. |
+
+## Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,swift,java,cpp,androidstudio,xcode,firebase,sqlite&perline=10" alt="Flutter, Dart, Kotlin, Swift, Java, C++, Android Studio, Xcode, Firebase, SQLite"/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,gradle,linux,apple,windows,vscode,postman&perline=10" alt="Git, GitHub, GitHub Actions, Gradle, Linux, Apple, Windows, VS Code, Postman"/>
+</p>
+
+| Area | Tools |
+|---|---|
+| **Languages** | Dart, Kotlin, Swift, Java, C++, SQL |
+| **Frameworks** | Flutter, Jetpack Compose, Android SDK, iOS app extensions, Win32, AppKit, GTK |
+| **Native integration** | Accessibility Services, system overlays, custom keyboards, share extensions, platform channels, global hotkeys |
+| **Architecture & state** | Clean Architecture, MVVM, Repository pattern, multi-process Android, GetX, Riverpod, Provider, BLoC |
+| **Backend & data** | REST (Dio, OkHttp), Firebase Auth, Google / Apple / Facebook sign-in, Hive, SQLite, Room |
+| **Release** | Play Console, App Store Connect, TestFlight, Partner Center (MSIX), code signing & notarization, GitHub Actions |
+
+## More apps I've shipped
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="https://rarimonahmed.github.io/assets/icons/com.spagreen.cctv.png" width="44" align="left" alt=""/>
+&nbsp;<b>CamView TV</b> &middot; CCTV monitoring<br/>
+&nbsp;<sub>Flutter &middot; Android TV &middot; <b>100K+ downloads</b></sub><br clear="left"/>
+<a href="https://play.google.com/store/apps/details?id=com.spagreen.cctv">Google Play →</a>
+</td>
+<td width="50%" valign="top">
+<img src="https://rarimonahmed.github.io/assets/icons/com.oxoo.spagreen.png" width="44" align="left" alt=""/>
+&nbsp;<b>OXOO Flutter</b> &middot; Live TV &amp; movies<br/>
+&nbsp;<sub>Flutter &middot; REST API &middot; sold on CodeCanyon</sub><br clear="left"/>
+<a href="https://codecanyon.net/item/oxoo-flutter-live-tv-movie-portal-app-for-ios-and-android/33392875">CodeCanyon →</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://rarimonahmed.github.io/assets/icons/com.spagreen.flixootv.png" width="44" align="left" alt=""/>
+&nbsp;<b>Flixoo Smart TV</b> &middot; Android TV streaming<br/>
+&nbsp;<sub>Flutter &middot; D-pad UI &middot; 5K+ downloads</sub><br clear="left"/>
+<a href="https://play.google.com/store/apps/details?id=com.spagreen.flixootv">Google Play →</a>
+</td>
+<td width="50%" valign="top">
+<img src="https://rarimonahmed.github.io/assets/icons/com.amarschool.app.png" width="44" align="left" alt=""/>
+&nbsp;<b>Amar School</b> &middot; School management<br/>
+&nbsp;<sub>Flutter &middot; Firebase &middot; 10K+ downloads</sub><br clear="left"/>
+<a href="https://play.google.com/store/apps/details?id=com.amarschool.app">Google Play →</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://rarimonahmed.github.io/assets/icons/com.delix.rider.png" width="44" align="left" alt=""/>
+&nbsp;<b>Delix Courier</b> &middot; Rider &amp; Merchant apps<br/>
+&nbsp;<sub>Flutter &middot; REST API &middot; logistics</sub><br clear="left"/>
+<a href="https://play.google.com/store/apps/details?id=com.delix.rider">Rider →</a> &nbsp; <a href="https://play.google.com/store/apps/details?id=com.delix.merchant">Merchant →</a>
+</td>
+<td width="50%" valign="top">
+<img src="https://rarimonahmed.github.io/assets/icons/com.paran_computer.png" width="44" align="left" alt=""/>
+&nbsp;<b>PARAN Computer</b> &middot; Training institute<br/>
+&nbsp;<sub>Flutter &middot; REST API &middot; 500+ downloads</sub><br clear="left"/>
+<a href="https://play.google.com/store/apps/details?id=com.paran_computer">Google Play →</a>
+</td>
+</tr>
+</table>
+
+## Experience
+
+| Role | Company | Dates |
+|---|---|---|
+| **Associate Software Engineer** | Solution Explorer LLC | Jan 2026 – Jan 2027 |
+| **Mobile Application Developer** | SpaGreen Creative | Sep 2024 – Nov 2025 |
+| **Flutter Developer** | Binary Optimizers | Jan 2023 – Aug 2024 |
+| **Mobile Development Intern** | European IT Solutions Institute | Oct 2022 – Dec 2022 |
+
+Full details are on my [portfolio](https://rarimonahmed.github.io/#experience) and in my [resume (PDF)](https://rarimonahmed.github.io/assets/Rimon_Ahmed_Mobile_Application_Developer_CV.pdf).
+
+## GitHub activity
+
 <div align="center">
-  <a href="https://github.com/RARimonAhmed?tab=repositories">
-    <img src="https://img.shields.io/badge/View_All_Projects-0A66C2?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects"/>
-  </a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RARimonAhmed&theme=github" height="165" alt="GitHub stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RARimonAhmed&theme=github" height="165" alt="Most used languages"/>
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=RARimonAhmed&theme=default&hide_border=true&ring=2F54EB&fire=2F54EB&currStreakLabel=2F54EB" alt="GitHub streak"/>
 </div>
 
----
+<sub>Most of my 2026 work is in private company repositories, so it doesn't show in these public stats.</sub>
 
-### 💼 Work Experience
+## Let's talk
 
-**🔹 Mobile App Developer** @ SpaGreen Creative *(Sep 2024 - Present)*
-- Developing high-performance mobile applications using Flutter framework
-- Implementing new features and improving existing functionality
-- Collaborating with cross-functional teams for product delivery
-
-**🔹 Flutter Developer** @ Binary Optimizers *(Jan 2023 - Aug 2024)*
-- Built cross-platform mobile applications from concept to deployment
-- Expertise in state management (GetX, Provider, Riverpod, BLoC)
-- Implemented Clean Architecture and MVVM patterns
-
----
-
-### 🏆 Achievements
-
-- ✅ **9+ Apps** successfully deployed to Play Store & App Store
-- ✅ **100% Success Rate** in project delivery
-- ✅ **2+ Years** of professional mobile development experience
-- ✅ **Diploma CGPA:** 3.71/4.0 with excellence in Computer Technology
-- ✅ Specialized in **Clean Architecture** and **Performance Optimization**
-
----
-
-### 📫 Let's Connect!
+I'm open to **Flutter, mobile and cross-platform roles**, remote or in Dhaka. The fastest way to reach me is [email](mailto:rayhanahmedrimon44@gmail.com) or [LinkedIn](https://www.linkedin.com/in/ra-rimon-ahmed/).
 
 <div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ra-rimon-ahmed-a98a8926a/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rayhanahmedrimon44@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RARimonAhmed)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://your-portfolio-link.com)
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=RARimonAhmed&color=0A66C2&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0A66C2&height=100&section=footer" alt="Footer"/>
+  <img src="https://komarev.com/ghpvc/?username=RARimonAhmed&color=2F54EB&style=flat-square&label=Profile+views" alt="Profile views"/>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F54EB,100:0B1220&height=110&section=footer" width="100%" alt=""/>
 </div>
