@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,100:2F54EB&height=190&section=header&text=Rimon%20Ahmed&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Mobile%20Application%20Developer%20%E2%80%94%20Flutter%20%C2%B7%20Kotlin%20%C2%B7%20Swift&descSize=17&descAlignY=58" alt="Rimon Ahmed, Mobile Application Developer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,100:2F54EB&height=190&section=header&text=Rimon%20Ahmed&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Mobile%20Application%20Developer%20%E2%80%94%20Flutter%20%C2%B7%20Dart%20%C2%B7%20Java%20%C2%B7%20Kotlin%20%C2%B7%20Cross-Platform&descSize=17&descAlignY=58" alt="Rimon Ahmed, Mobile Application Developer" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=2F54EB&center=true&vCenter=true&width=560&lines=I+build+apps+that+work+inside+every+app;Shipped+Aissista+on+5+platforms+and+3+stores;Flutter+%2B+native+Android%2C+iOS+and+desktop;Open+to+new+roles+%E2%80%94+remote+or+Dhaka" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=2F54EB&center=true&vCenter=true&width=560&lines=I+build+apps+that+work+inside+every+app;Shipped+Aissista+on+5+platforms+and+3+stores;Flutter%2C+Dart%2C+Java%2C+Kotlin+%E2%80%94+cross-platform;Open+to+new+roles+%E2%80%94+remote+or+Dhaka" alt="Typing intro"/>
 
 <p>
   <a href="https://rarimonahmed.github.io/"><img src="https://img.shields.io/badge/Portfolio-rarimonahmed.github.io-2F54EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
@@ -16,10 +16,10 @@
 
 ## About me
 
-I'm a **Mobile Application Developer** in Dhaka, Bangladesh, with **4 years** of professional experience (since January 2023) building and shipping Flutter and native apps.
+I'm a **Mobile Application Developer** in Dhaka, Bangladesh, with **4 years** of professional experience (since January 2023) building and shipping Flutter and native Android apps with **Flutter, Dart, Java and Kotlin**.
 
 - At **Solution Explorer LLC** I was the main developer of **[Aissista](https://aissista.com)**, an AI writing assistant that works inside any app on **Android, iOS, Windows, macOS and Linux**. 630+ commits in one year.
-- I write the native side too: Android Accessibility Service, overlays and keyboard in **Kotlin**, iOS keyboard and share extensions in **Swift**, and desktop integrations in **C++**.
+- I work on the native side too: Android Accessibility Service, overlays and keyboard in **Kotlin**, the iOS keyboard and share extensions, and the Windows, macOS and Linux desktop integrations.
 - Earlier I shipped streaming, Android TV, CCTV (**100K+ downloads**), education and delivery apps.
 - Studying for a **B.Sc. in CSE** at Uttara University. Diploma in Computer Technology, CGPA 3.71 / 4.00.
 
@@ -35,7 +35,7 @@ I'm a **Mobile Application Developer** in Dhaka, Bangladesh, with **4 years** of
 
 <table>
 <tr>
-<td width="96" valign="top"><img src="https://rarimonahmed.github.io/assets/icons/com.aissista.aissista_ai.png" width="80" alt="Aissista icon"/></td>
+<td width="96" valign="top"><img src="https://rarimonahmed.github.io/assets/icons/com.aissista.aissista_ai.png?v=2" width="80" alt="Aissista icon"/></td>
 <td>
 
 **AI writing assistant: select text in any app, then rewrite, summarize, translate or fix it with AI.**<br/>
@@ -53,22 +53,22 @@ One Flutter codebase, with separate Flutter engines for the main app, the writin
 | Platform | Stack | What I built |
 |---|---|---|
 | **Android** | Kotlin, Jetpack Compose | Accessibility Service that detects selected text in any app, floating bubble and overlay, Replace / Insert back into the field, custom keyboard (IME) with AI toolbar. Rebuilt the app natively, with background parts in separate processes and an AES-GCM encrypted session. |
-| **iOS** | Swift | Keyboard extension with AI toolbar, dark mode and emoji panel; Share extension; sign-in shared through App Groups and Keychain; fixed the App Store review rejection. |
-| **Windows** | C++, MSIX | System-wide text selection, floating button, global prompt hotkeys, tray and launch at startup; MSIX for the Microsoft Store and an Inno Setup installer. |
-| **macOS** | Swift, AX API | Selection capture through the Accessibility API, paste-back with CGEvent; signed and notarized DMG built with GitHub Actions. |
+| **iOS** | App extensions | Keyboard extension with AI toolbar, dark mode and emoji panel; Share extension; sign-in shared through App Groups and Keychain; fixed the App Store review rejection. |
+| **Windows** | Flutter desktop, MSIX | System-wide text selection, floating button, global prompt hotkeys, tray and launch at startup; MSIX for the Microsoft Store and an Inno Setup installer. |
+| **macOS** | Flutter desktop, AX API | Selection capture through the Accessibility API, paste-back; signed and notarized DMG built with GitHub Actions. |
 | **Linux** | GTK, .deb | Selection overlay, global hotkeys, .deb packaging and CI on Ubuntu 22.04 and 24.04. |
 
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,swift,java,cpp,androidstudio,xcode,firebase,sqlite&perline=10" alt="Flutter, Dart, Kotlin, Swift, Java, C++, Android Studio, Xcode, Firebase, SQLite"/><br/>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,java,kotlin,androidstudio,xcode,firebase,sqlite&perline=10" alt="Flutter, Dart, Java, Kotlin, Android Studio, Xcode, Firebase, SQLite"/><br/>
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,gradle,linux,apple,windows,vscode,postman&perline=10" alt="Git, GitHub, GitHub Actions, Gradle, Linux, Apple, Windows, VS Code, Postman"/>
 </p>
 
 | Area | Tools |
 |---|---|
-| **Languages** | Dart, Kotlin, Swift, Java, C++, SQL |
-| **Frameworks** | Flutter, Jetpack Compose, Android SDK, iOS app extensions, Win32, AppKit, GTK |
+| **Languages** | Dart, Java, Kotlin, SQL |
+| **Frameworks** | Flutter, Android SDK, Jetpack Compose, iOS app extensions, Windows / macOS / Linux desktop |
 | **Native integration** | Accessibility Services, system overlays, custom keyboards, share extensions, platform channels, global hotkeys |
 | **Architecture & state** | Clean Architecture, MVVM, Repository pattern, multi-process Android, GetX, Riverpod, Provider, BLoC |
 | **Backend & data** | REST (Dio, OkHttp), Firebase Auth, Google / Apple / Facebook sign-in, Hive, SQLite, Room |
@@ -79,13 +79,13 @@ One Flutter codebase, with separate Flutter engines for the main app, the writin
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="https://rarimonahmed.github.io/assets/icons/com.spagreen.cctv.png" width="44" align="left" alt=""/>
+<img src="https://rarimonahmed.github.io/assets/icons/com.spagreen.cctv.png?v=2" width="44" align="left" alt=""/>
 &nbsp;<b>CamView TV</b> &middot; CCTV monitoring<br/>
 &nbsp;<sub>Flutter &middot; Android TV &middot; <b>100K+ downloads</b></sub><br clear="left"/>
 <a href="https://play.google.com/store/apps/details?id=com.spagreen.cctv">Google Play →</a>
 </td>
 <td width="50%" valign="top">
-<img src="https://rarimonahmed.github.io/assets/icons/com.oxoo.spagreen.png" width="44" align="left" alt=""/>
+<img src="https://rarimonahmed.github.io/assets/icons/com.oxoo.spagreen.png?v=2" width="44" align="left" alt=""/>
 &nbsp;<b>OXOO Flutter</b> &middot; Live TV &amp; movies<br/>
 &nbsp;<sub>Flutter &middot; REST API &middot; sold on CodeCanyon</sub><br clear="left"/>
 <a href="https://codecanyon.net/item/oxoo-flutter-live-tv-movie-portal-app-for-ios-and-android/33392875">CodeCanyon →</a>
@@ -93,13 +93,13 @@ One Flutter codebase, with separate Flutter engines for the main app, the writin
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="https://rarimonahmed.github.io/assets/icons/com.spagreen.flixootv.png" width="44" align="left" alt=""/>
+<img src="https://rarimonahmed.github.io/assets/icons/com.spagreen.flixootv.png?v=2" width="44" align="left" alt=""/>
 &nbsp;<b>Flixoo Smart TV</b> &middot; Android TV streaming<br/>
 &nbsp;<sub>Flutter &middot; D-pad UI &middot; 5K+ downloads</sub><br clear="left"/>
 <a href="https://play.google.com/store/apps/details?id=com.spagreen.flixootv">Google Play →</a>
 </td>
 <td width="50%" valign="top">
-<img src="https://rarimonahmed.github.io/assets/icons/com.amarschool.app.png" width="44" align="left" alt=""/>
+<img src="https://rarimonahmed.github.io/assets/icons/com.amarschool.app.png?v=2" width="44" align="left" alt=""/>
 &nbsp;<b>Amar School</b> &middot; School management<br/>
 &nbsp;<sub>Flutter &middot; Firebase &middot; 10K+ downloads</sub><br clear="left"/>
 <a href="https://play.google.com/store/apps/details?id=com.amarschool.app">Google Play →</a>
@@ -107,13 +107,13 @@ One Flutter codebase, with separate Flutter engines for the main app, the writin
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="https://rarimonahmed.github.io/assets/icons/com.delix.rider.png" width="44" align="left" alt=""/>
+<img src="https://rarimonahmed.github.io/assets/icons/com.delix.rider.png?v=2" width="44" align="left" alt=""/>
 &nbsp;<b>Delix Courier</b> &middot; Rider &amp; Merchant apps<br/>
 &nbsp;<sub>Flutter &middot; REST API &middot; logistics</sub><br clear="left"/>
 <a href="https://play.google.com/store/apps/details?id=com.delix.rider">Rider →</a> &nbsp; <a href="https://play.google.com/store/apps/details?id=com.delix.merchant">Merchant →</a>
 </td>
 <td width="50%" valign="top">
-<img src="https://rarimonahmed.github.io/assets/icons/com.paran_computer.png" width="44" align="left" alt=""/>
+<img src="https://rarimonahmed.github.io/assets/icons/com.paran_computer.png?v=2" width="44" align="left" alt=""/>
 &nbsp;<b>PARAN Computer</b> &middot; Training institute<br/>
 &nbsp;<sub>Flutter &middot; REST API &middot; 500+ downloads</sub><br clear="left"/>
 <a href="https://play.google.com/store/apps/details?id=com.paran_computer">Google Play →</a>
