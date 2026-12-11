@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,100:2F54EB&height=190&section=header&text=Rimon%20Ahmed&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Mobile%20Application%20Developer%20%E2%80%94%20Flutter%20%C2%B7%20Dart%20%C2%B7%20Java%20%C2%B7%20Kotlin%20%C2%B7%20Cross-Platform&descSize=17&descAlignY=58" alt="Rimon Ahmed, Mobile Application Developer" width="100%"/>
+<img src="https://rarimonahmed.github.io/assets/img/cover.jpg" alt="RA Rimon Ahmed, Mobile App Developer. Flutter, Dart, Java, Android, iOS" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=2F54EB&center=true&vCenter=true&width=560&lines=I+build+apps+that+work+inside+every+app;Shipped+Aissista+on+5+platforms+and+3+stores;Flutter%2C+Dart%2C+Java%2C+Kotlin+%E2%80%94+cross-platform;Open+to+new+roles+%E2%80%94+remote+or+Dhaka" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=2F54EB&center=true&vCenter=true&width=560&lines=I+build+apps+that+work+inside+every+app;Shipped+Aissista+on+5+platforms+and+3+stores;Flutter%2C+Dart%2C+Java%2C+Kotlin+%E2%80%94+cross-platform;Open+to+remote+%26+international+roles" alt="Typing intro"/>
 
 <p>
   <a href="https://rarimonahmed.github.io/"><img src="https://img.shields.io/badge/Portfolio-rarimonahmed.github.io-2F54EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
@@ -16,7 +16,7 @@
 
 ## About me
 
-I'm a **Mobile Application Developer** in Dhaka, Bangladesh, with **4 years** of professional experience (since January 2023) building and shipping Flutter and native Android apps with **Flutter, Dart, Java and Kotlin**.
+I'm a **Mobile Application Developer** based in Dhaka, Bangladesh, with **4 years** of professional experience (since 2023) building and shipping Flutter and native Android apps with **Flutter, Dart, Java and Kotlin**.
 
 - At **Solution Explorer LLC** I was the main developer of **[Aissista](https://aissista.com)**, an AI writing assistant that works inside any app on **Android, iOS, Windows, macOS and Linux**. 630+ commits in one year.
 - I work on the native side too: Android Accessibility Service, overlays and keyboard in **Kotlin**, the iOS keyboard and share extensions, and the Windows, macOS and Linux desktop integrations.
@@ -125,9 +125,9 @@ One Flutter codebase, with separate Flutter engines for the main app, the writin
 
 | Role | Company | Dates |
 |---|---|---|
-| **Associate Software Engineer** | Solution Explorer LLC | Jan 2026 – Jan 2027 |
+| **Associate Software Engineer** | Solution Explorer LLC (Remote, USA) | Jan 2026 – Jan 2027 |
 | **Mobile Application Developer** | SpaGreen Creative | Sep 2024 – Nov 2025 |
-| **Flutter Developer** | Binary Optimizers | Jan 2023 – Aug 2024 |
+| **Flutter Developer** | Binary Optimizers | Feb 2023 – Aug 2024 |
 | **Mobile Development Intern** | European IT Solutions Institute | Oct 2022 – Dec 2022 |
 
 Full details are on my [portfolio](https://rarimonahmed.github.io/#experience) and in my [resume (PDF)](https://rarimonahmed.github.io/assets/Rimon_Ahmed_Mobile_Application_Developer_CV.pdf).
@@ -145,7 +145,7 @@ Full details are on my [portfolio](https://rarimonahmed.github.io/#experience) a
 
 ## Let's talk
 
-I'm open to **Flutter, mobile and cross-platform roles**, remote or in Dhaka. The fastest way to reach me is [email](mailto:rayhanahmedrimon44@gmail.com) or [LinkedIn](https://www.linkedin.com/in/ra-rimon-ahmed/).
+I'm open to **Flutter, mobile and cross-platform roles**: remote with teams worldwide, international companies, or on-site in Dhaka. My last role was 100% remote for a US company. The fastest way to reach me is [email](mailto:rayhanahmedrimon44@gmail.com) or [LinkedIn](https://www.linkedin.com/in/ra-rimon-ahmed/).
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=RARimonAhmed&color=2F54EB&style=flat-square&label=Profile+views" alt="Profile views"/>
